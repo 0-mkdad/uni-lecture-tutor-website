@@ -2,11 +2,11 @@
 
 **Your university. Your language. Your personal AI tutor.**
 
-Uni Lecture Tutor (public product version **1.0.0**) is an independent, multilingual university learning assistant designed for ChatGPT. Turn readable lectures into structured study sessions, build understanding, practise independently and prepare for exams.
+Uni Lecture Tutor (public product version **1.1.0**) is an independent, multilingual university learning assistant designed for ChatGPT. Turn readable lectures into structured study sessions, build understanding, practise independently and prepare for exams.
 
-## Upcoming public update 1.1.0
+## Public release 1.1.0
 
-The 1.1.0 package is prepared for OpenAI submission; 1.0.0 is the last confirmed published version. New capabilities are described as a preview until approval and publication.
+Version 1.1.0 was approved by OpenAI and published on 30 November 2026. [Open Uni Lecture Tutor in ChatGPT](https://chatgpt.com/plugins/plugin_asdk_app_6b0985a24dd08191a51a3572ee9d3614). Access depends on the plan, region, workspace and supported interface.
 
 - **Learn a language without lecture files:** Set a goal for university, work or everyday life. Start with a provisional, CEFR-informed skill assessment, then practise through contextual vocabulary, dialogues, writing and supported audio activities. It is not an official language certificate.
 - **More reliable learning progress:** Spaced review retains previously assessed evidence when an exercise is skipped or cannot be graded. Unresolved mistakes stay eligible for review, and repeating a familiar item does not by itself establish transfer to new material.
