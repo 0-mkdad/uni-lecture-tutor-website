@@ -101,6 +101,7 @@
     <section id="coverage" tabindex="-1">
       <h2>Optional coverage calculator</h2>
       <p>When ChatGPT invokes <code>validate_lecture_coverage</code>, the Cloudflare Worker receives <code>total_pages</code> (the PDF page count) and <code>covered_pages</code> (the page numbers marked covered). It counts distinct covered pages and returns the remaining count, percentage and first uncovered page, if any. The tool is read-only and stateless. Its contract requires no files, text, filenames or student identity. The publisher maintains no separate student account or progress database.</p>
+    <p>For version 1.1.0, the calculator remains optional. Language-learning conversations, assessment answers and checkpoints are not inputs to its numeric contract. If it fails, the tutor is designed to use available host-local checks or manual tracking without sending additional learning content to the calculator. This does not change processing by ChatGPT or technical metadata handled by infrastructure providers. The design is not a technical guarantee that a host will never disclose data.</p>
     </section>
     <section id="retention" tabindex="-1">
       <h2>Request metadata and retention</h2>

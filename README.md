@@ -4,6 +4,17 @@
 
 Uni Lecture Tutor (public product version **1.0.0**) is an independent, multilingual university learning assistant designed for ChatGPT. Turn readable lectures into structured study sessions, build understanding, practise independently and prepare for exams.
 
+## Upcoming public update 1.1.0
+
+The 1.1.0 package is prepared for OpenAI submission; 1.0.0 is the last confirmed published version. New capabilities are described as a preview until approval and publication.
+
+- **Learn a language without lecture files:** Set a goal for university, work or everyday life. Start with a provisional, CEFR-informed skill assessment, then practise through contextual vocabulary, dialogues, writing and supported audio activities. It is not an official language certificate.
+- **More reliable learning progress:** Spaced review retains previously assessed evidence when an exercise is skipped or cannot be graded. Unresolved mistakes stay eligible for review, and repeating a familiar item does not by itself establish transfer to new material.
+- **Keep learning if the coverage tool fails:** The optional numeric MCP calculator is not required for teaching. If it times out, is rate-limited or returns invalid data, the tutor is designed to continue with available local checks or transparent manual tracking, without inventing verification results.
+- **More focused, resilient study sessions:** Reorganised teaching instructions, accessible text alternatives and portable checkpoints support continuity. Assessment remains evidence-based, source-grounded and subject to the capabilities of ChatGPT.
+
+The public website does not host student accounts or the tutor's learning engine. The optional numeric MCP service remains subject to infrastructure availability. No empirical learning-outcome improvement is claimed.
+
 ## Key features
 
 - **Lecture intelligence:** Invoke the tutor and submit accessible lecture files; no written launch prompt is required. The workflow is designed to map lectures and begin the first supported objective in the same response. Identify prerequisites, sequence topics and follow source references. Track pages and elements, distinguishing inspected, explained and unreadable content.

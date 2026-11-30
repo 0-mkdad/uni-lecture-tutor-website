@@ -100,6 +100,7 @@
     <section id="coverage" tabindex="-1">
       <h2>Optionaler Rechner für die Seitenabdeckung</h2>
       <p>Wenn ChatGPT <code>validate_lecture_coverage</code> aufruft, erhält der Cloudflare Worker <code>total_pages</code> (PDF-Seitenzahl) und <code>covered_pages</code> (Nummern der bearbeiteten Seiten). Er zählt die bearbeiteten Seiten ohne Duplikate und gibt die Zahl der offenen Seiten, den Prozentwert und gegebenenfalls die erste offene Seite zurück. Das Werkzeug arbeitet nur lesend und zustandslos. Es benötigt keine Dateien, Texte, Dateinamen oder Angaben zur Identität. Der Anbieter betreibt keine gesonderten Lernkonten und keine Fortschrittsdatenbank.</p>
+    <p>In Version 1.1.0 bleibt der Rechner optional. Sprachlerngespräche, Antworten und Lernstände gehören nicht zu seinem numerischen Eingabevertrag. Bei Störungen soll der Tutor verfügbare lokale Prüfungen oder manuelle Erfassung nutzen, ohne weitere Lerninhalte an den Rechner zu senden. Die Verarbeitung durch ChatGPT und technische Metadaten der Infrastruktur bleiben davon unberührt. Die Konzeption ist keine technische Garantie gegen jede Offenlegung durch die Plattform.</p>
     </section>
     <section id="retention" tabindex="-1">
       <h2>Technische Daten und Speicherdauer</h2>
