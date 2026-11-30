@@ -2,6 +2,7 @@ const { chromium } = require("playwright");
 const assert = require("node:assert/strict");
 const fs = require("node:fs");
 const path = require("node:path");
+const release = require("./release-contract.json");
 const BASE = "http://127.0.0.1:4173/uni-lecture-tutor-website/";
 const ARTIFACTS = process.env.QA_ARTIFACTS || "qa-artifacts";
 const langs = ["en", "de", "ar"];
@@ -55,6 +56,8 @@ const prefix = lang => lang === "en" ? "" : lang + "/";
               assert.equal(await page.locator("#workflow .flow-lecture .flow-rail > li").count(), 6);
               assert.equal(await page.locator("#workflow .flow-exam .flow-rail > li").count(), 6);
               assert.ok(await page.locator("#workflow .flow-status").isVisible());
+              assert.ok((await page.locator(".upgrade-hero-copy .kicker").textContent()).includes(release.publicVersion), "current public release heading");
+              assert.ok(await page.locator("#" + release.releaseAnchor).isVisible(), "current release section");
               const flowLayout = await page.locator(".learning-flow").evaluate(el => {
                 const r = el.getBoundingClientRect();
                 const cards = [...el.children].map(c => c.getBoundingClientRect());
@@ -136,7 +139,10 @@ const prefix = lang => lang === "en" ? "" : lang + "/";
               assert.ok(Math.abs(guideLayout.width - guideLayout.expected) <= 1, "getting-started page width differs from intended layout");
               await page.screenshot({path: path.join(ARTIFACTS, "guide-" + lang + "-" + profile.name + ".png"), fullPage: true, animations: "disabled"});
               assert.equal(await page.locator(".guide-steps > li").count(), 5);
-              assert.equal(await page.locator(".prompt-list blockquote").count(), 3);
+              assert.equal(await page.locator(".prompt-list blockquote").count(), release.baseGuidePrompts + release.releaseGuidePrompts);
+              const releaseGuide = page.locator("#" + release.releaseAnchor);
+              assert.ok(await releaseGuide.isVisible(), "current release guide");
+              assert.equal(await releaseGuide.locator(".prompt-list blockquote").count(), release.releaseGuidePrompts);
               if (await page.locator(".copy-prompt").count()) {
                 await page.locator(".copy-prompt").first().click();
                 const expected = (await page.locator(".prompt-list blockquote > p").first().textContent()).trim();

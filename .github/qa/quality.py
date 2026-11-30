@@ -11,6 +11,7 @@ import sys
 import xml.etree.ElementTree as ET
 
 ROOT = Path(__file__).resolve().parents[2]
+RELEASE = json.loads((Path(__file__).with_name("release-contract.json")).read_text(encoding="utf-8"))
 BASE = "https://0-mkdad.github.io/uni-lecture-tutor-website/"
 PREFIX = urlsplit(BASE).path
 LANGS = ("en", "de", "ar")
@@ -154,7 +155,7 @@ def run():
             check(page.class_count("discipline-icon") == 24, f"{path}: expected 24 profiles")
             check(page.class_count("flow-track") == 2, f"{path}: expected two learning paths")
             check(page.class_count("flow-number") == 12, f"{path}: expected twelve learning steps")
-            check(page.class_count("flow-status") == 1, f"{path}: missing release preview notice")
+            check(page.class_count("flow-status") == 1, f"{path}: missing learning workflow status")
             check(page.class_count("demo-extras") == 1, f"{path}: missing demo overview")
             for anchor in ("study-modes", "languages-learning", "source-integrity", "learning-progress", "exports"):
                 check(anchor in page.ids, f"{path}: missing capability section {anchor}")
@@ -162,7 +163,8 @@ def run():
             check(page.class_count("provenance-card") == 5, f"{path}: expected five provenance labels")
             check(page.class_count("discipline-text") == 24, f"{path}: expected 24 discipline explanations")
             check(page.class_count("language-example") == 1, f"{path}: missing multilingual example")
-            check("1.0.0" in source, f"{path}: missing public version")
+            check(RELEASE["releaseAnchor"] in page.ids, f"{path}: missing current release section")
+            check(bool(re.search(r'<p class="kicker">[^<]*' + re.escape(RELEASE["publicVersion"]) + r'</p>', source)), f"{path}: missing current public version {RELEASE['publicVersion']} in a release heading")
             COUNTS["profiles"] += page.class_count("discipline-icon")
         if filename == "support.html":
             check(page.class_count("support-page") == 1, f"{path}: missing wider support layout")
@@ -178,7 +180,12 @@ def run():
         if filename == "getting-started.html":
             check(page.class_count("getting-started-page") == 1, f"{path}: missing wider guide layout")
             check(page.class_count("guide-steps") == 1, f"{path}: missing guide")
-            check(sum(t == "blockquote" for t, _ in page.tags) == 3, f"{path}: expected three prompts")
+            expected_prompts = RELEASE["baseGuidePrompts"] + RELEASE["releaseGuidePrompts"]
+            check(sum(t == "blockquote" for t, _ in page.tags) == expected_prompts, f"{path}: expected {expected_prompts} prompts")
+            check(RELEASE["releaseAnchor"] in page.ids, f"{path}: missing current release guide")
+            release_section = re.search(r'<section\b[^>]*\bid="' + re.escape(RELEASE["releaseAnchor"]) + r'"[^>]*>(.*?)</section>', source, re.S)
+            release_prompts = len(re.findall(r"<blockquote\b", release_section.group(1))) if release_section else 0
+            check(release_prompts == RELEASE["releaseGuidePrompts"], f"{path}: incorrect release guide prompt count")
     check(len({parsed[p].title for p in expected}) == len(expected), "duplicate page titles")
     check(len({parsed[p].meta.get("description") for p in expected}) == len(expected), "duplicate descriptions")
     for path, page in parsed.items():
