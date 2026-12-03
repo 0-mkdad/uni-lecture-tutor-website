@@ -68,7 +68,7 @@
   <article>
     <header class="document-heading">
       <h1>Privacy notice</h1>
-      <p><time datetime="2026-11-30">Last updated 30 November 2026</time></p>
+      <p><time datetime="2026-12-03">Last updated 3 December 2026</time></p>
     </header>
     <nav class="privacy-index" aria-labelledby="privacy-index-label">
       <p id="privacy-index-label">On this page</p>
@@ -101,7 +101,7 @@
     <section id="coverage" tabindex="-1">
       <h2>Optional coverage calculator</h2>
       <p>When ChatGPT invokes <code>validate_lecture_coverage</code>, the Cloudflare Worker receives <code>total_pages</code> (the PDF page count) and <code>covered_pages</code> (the page numbers marked covered). It counts distinct covered pages and returns the remaining count, percentage and first uncovered page, if any. The tool is read-only and stateless. Its contract requires no files, text, filenames or student identity. The publisher maintains no separate student account or progress database.</p>
-    <p>For version 1.1.0, the calculator remains optional. Language-learning conversations, assessment answers and checkpoints are not inputs to its numeric contract. If it fails, the tutor is designed to use available host-local checks or manual tracking without sending additional learning content to the calculator. This does not change processing by ChatGPT or technical metadata handled by infrastructure providers. The design is not a technical guarantee that a host will never disclose data.</p>
+    <p>For version 1.2.0, the calculator remains optional. Progress files offered after substantive learning steps are generated in ChatGPT when supported and saved by the learner; the publisher does not receive or store them. Restricted recovery snapshots during protected assessments are designed to omit hidden answers and results. Language-learning conversations, assessment answers and checkpoints are not inputs to its numeric contract. If it fails, the tutor is designed to use available host-local checks or manual tracking without sending additional learning content to the calculator. This does not change processing by ChatGPT or technical metadata handled by infrastructure providers. The design is not a technical guarantee that a host will never disclose data.</p>
     </section>
     <section id="retention" tabindex="-1">
       <h2>Request metadata and retention</h2>
