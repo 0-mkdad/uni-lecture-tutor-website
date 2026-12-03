@@ -2,16 +2,20 @@
 
 **Your university. Your language. Your personal AI tutor.**
 
-Uni Lecture Tutor (public product version **1.1.0**) is an independent, multilingual university learning assistant designed for ChatGPT. Turn readable lectures into structured study sessions, build understanding, practise independently and prepare for exams.
+Uni Lecture Tutor (public product version **1.2.0**) is an independent, multilingual university learning assistant designed for ChatGPT. Turn readable lectures into structured study sessions, build understanding, practise independently and prepare for exams.
 
-## Public release 1.1.0
+## Public release 1.2.0
 
-Version 1.1.0 was approved by OpenAI and published on 30 November 2026. [Open Uni Lecture Tutor in ChatGPT](https://chatgpt.com/plugins/plugin_asdk_app_6b0985a24dd08191a51a3572ee9d3614). Access depends on the plan, region, workspace and supported interface.
+Version 1.2.0 was approved by OpenAI on 3 December 2026. [Open Uni Lecture Tutor in ChatGPT](https://chatgpt.com/plugins/plugin_asdk_app_6b0985a24dd08191a51a3572ee9d3614). Access depends on the plan, region, workspace and supported interface.
 
-- **Learn a language without lecture files:** Set a goal for university, work or everyday life. Start with a provisional, CEFR-informed skill assessment, then practise through contextual vocabulary, dialogues, writing and supported audio activities. It is not an official language certificate.
-- **More reliable learning progress:** Spaced review retains previously assessed evidence when an exercise is skipped or cannot be graded. Unresolved mistakes stay eligible for review, and repeating a familiar item does not by itself establish transfer to new material.
-- **Keep learning if the coverage tool fails:** The optional numeric MCP calculator is not required for teaching. If it times out, is rate-limited or returns invalid data, the tutor is designed to continue with available local checks or transparent manual tracking, without inventing verification results.
-- **More focused, resilient study sessions:** Reorganised teaching instructions, accessible text alternatives and portable checkpoints support continuity. Assessment remains evidence-based, source-grounded and subject to the capabilities of ChatGPT.
+- **Notation literacy:** Explain the name, reading, meaning and operation of letters, Greek symbols, accents, indices, operators and formula conditions, with context-specific alternative meanings.
+- **Adaptive pedagogy:** Choose teaching strategies, diagnostic questions, worked examples and gradually reduced hints based on available learning evidence. A final answer alone does not establish a learner's reasoning.
+- **Knowledge maps and exam intelligence:** Connect prerequisites and skills, identify gaps, distinguish independent performance from assisted practice and protect feedback in independent assessments until review.
+- **Memory and semester planning:** Prioritise due reviews, unresolved mistakes and study tasks across multiple courses; review intervals remain heuristics rather than calibrated predictions.
+- **Eight academic labs:** Bounded computational examples cover quadratic functions, binary search, lost updates, Ohm's law, dilution, probability, market equilibrium and spring mechanics. Interactive display depends on the host.
+- **Academic language bridge:** Learn languages without lecture files or practise answering in the exam language independently of subject knowledge. Language assessment is formative, not certification.
+- **Continuous portable progress:** The tutor is instructed to offer JSON after substantive learning turns when supported; learners save and reattach files themselves. Protected assessments use restricted recovery data. No automatic durable storage or cross-chat synchronisation is promised.
+- **Local validation:** The bundled schema validator uses Python's standard library when supported host execution is available, without installing third-party Python packages. The optional numerical MCP calculator remains available, with local or manual fallback.
 
 The public website does not host student accounts or the tutor's learning engine. The optional numeric MCP service remains subject to infrastructure availability. No empirical learning-outcome improvement is claimed.
 
@@ -24,11 +28,11 @@ The public website does not host student accounts or the tutor's learning engine
 - **Interactive practice:** Use study cards, mathematical visualisations, concept maps, diagrams, guided navigation, flashcard-style practice, quizzes and exercises where supported. Text alternatives remain available.
 - **Exam preparation:** Practise lecture-specific and cumulative assessments with corrective feedback, progressive hints and targeted review. Distinguish recall, application, reasoning and transfer; answer independently before revealing a solution.
 - **Multiple lectures and courses:** Organise a single lecture or a complete course, connect related concepts across lectures and keep track of cumulative progress.
-- **Portable continuity:** Save a portable checkpoint yourself and reattach relevant lecture files in a new conversation. Imported history must be reconciled with accessible evidence; it does not prove mastery. No automatic durable storage or cross-chat file access is promised.
+- **Portable continuity:** Save the offered JSON checkpoint after substantive learning turns when supported, and reattach relevant lecture files in a new conversation. Imported history must be reconciled with accessible evidence; it does not prove mastery. No automatic durable storage or cross-chat file access is promised.
 
 ## Study modes, source integrity and exports
 
-- Guided and continuous teaching, adjustable depth, direct answers, notes, independent practice, review and practice exams are supported learner requests; not separate guaranteed UI modes.
+- Guided and continuous teaching, adjustable depth, direct answers, notes, independent practice, review, practice exams, academic labs, language bridging and gap repair are supported learner requests; not separate guaranteed UI modes.
 - Five labelled categories distinguish essential knowledge, authentic examples, source-grounded notes, generated learning content and independently verified external information.
 - Page and element coverage are distinct from assessment and mastery. Revealed, supported and skipped answers do not automatically prove independent mastery; review suggestions do not create automatic reminders.
 - Request a study script (PDF, Markdown or DOCX), formula sheet, academic glossary, practice exam, separate solutions, Anki-compatible UTF-8 CSV, error notebook or portable JSON checkpoint. Files depend on host support; copyable formats are the fallback. No direct Anki integration or external automatic storage.
