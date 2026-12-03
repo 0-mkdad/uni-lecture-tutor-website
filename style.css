@@ -100,7 +100,7 @@
 
 *, *::before, *::after { box-sizing: border-box; }
 [hidden] { display: none !important; }
-body { min-block-size: 100vh; margin: 0; display: flex; flex-direction: column; }
+body { min-block-size: 100vh; margin: 0; display: flex; flex-direction: column; overflow-wrap: anywhere; }
 main { flex: 1; }
 img { display: block; max-inline-size: 100%; }
 a { color: var(--accent); text-underline-offset: .2em; }
@@ -112,7 +112,7 @@ button { cursor: pointer; }
 
 h1, h2, h3, p, figure, dl, ol, ul { margin-block: 0; }
 p + p { margin-block-start: var(--space-3); }
-h1, h2, h3 { line-height: 1.18; overflow-wrap: break-word; }
+h1, h2, h3 { line-height: 1.18; overflow-wrap: anywhere; }
 h1, .section-title { font-family: var(--body); font-weight: 720; letter-spacing: -.035em; }
 .section-title { font-size: clamp(1.75rem, 3.2vw, 2.75rem); line-height: 1.2; }
 [dir="rtl"] :is(h1, .section-title) { line-height: 1.32; font-weight: 650; letter-spacing: normal; }
@@ -189,7 +189,7 @@ h1, .section-title { font-family: var(--body); font-weight: 720; letter-spacing:
 .arrow { display: inline-block; flex: none; font-family: var(--body); }
 [dir="rtl"] .arrow { transform: scaleX(-1); }
 .section, .document { padding-block: var(--section-space); }
-.section-intro, .upgrade-intro { display: grid; align-content: start; gap: var(--space-3); }
+.section-intro, .upgrade-intro { display: grid; grid-template-columns: minmax(0, 1fr); min-inline-size: 0; align-content: start; gap: var(--space-3); }
 .section-intro p, .upgrade-intro > p { max-inline-size: 64ch; color: var(--muted); line-height: 1.7; }
 .upgrade-intro { max-inline-size: 72ch; margin-block-end: var(--space-8); }
 .section-intro p { margin: 0; }
@@ -197,6 +197,7 @@ h1, .section-title { font-family: var(--body); font-weight: 720; letter-spacing:
 /* Landing hero: no fixed heights or competing margins. */
 .hero { display: grid; grid-template-columns: minmax(0, .9fr) minmax(0, 1.1fr); align-items: start; gap: clamp(1.5rem, 3.5vw, 3rem); padding-block: var(--section-space); }
 .upgrade-hero-copy { min-inline-size: 0; display: flex; flex-direction: column; align-items: flex-start; gap: var(--space-6); }
+.upgrade-hero-copy > * { min-inline-size: 0; max-inline-size: 100%; }
 .hero h1 { font-family: var(--body); font-size: clamp(2.25rem, 4.2vw, 3.85rem); line-height: 1.12; font-weight: 720; letter-spacing: -.045em; }
 .hero h1 em { display: block; color: var(--accent); font-style: normal; }
 [dir="rtl"] .hero h1 { letter-spacing: normal; line-height: 1.35; font-size: clamp(2rem, 3.9vw, 3.5rem); }
@@ -277,7 +278,7 @@ summary { cursor: pointer; }
 .upgrade-grid { grid-template-columns: repeat(auto-fit, minmax(min(100%, 17rem), 1fr)); }
 .upgrade-science { grid-template-columns: repeat(auto-fit, minmax(min(100%, 15rem), 1fr)); }
 .upgrade-card { display: flex; flex-direction: column; align-items: flex-start; gap: var(--space-3); background: var(--surface); border: 1px solid var(--line); padding: var(--card-space); border-radius: var(--radius-md); min-inline-size: 0; }
-.upgrade-card h3, .upgrade-card h2 { margin: 0; font-size: 1.15rem; line-height: 1.4; }
+.upgrade-card h3, .upgrade-card h2 { margin: 0; min-inline-size: 0; max-inline-size: 100%; font-size: 1.15rem; line-height: 1.4; overflow-wrap: anywhere; }
 .upgrade-card p { margin: 0; color: var(--muted); font-size: .95rem; line-height: 1.65; overflow-wrap: anywhere; }
 .upgrade-index { display: inline-grid; place-items: center; inline-size: 2.25rem; block-size: 2.25rem; border-radius: var(--radius-sm); background: var(--wash); color: var(--accent); font-weight: 750; font-size: .82rem; font-variant-numeric: tabular-nums; }
 .upgrade-disciplines { grid-template-columns: repeat(auto-fit, minmax(min(100%, 15rem), 1fr)); list-style: none; padding: 0; }
@@ -314,7 +315,7 @@ summary { cursor: pointer; }
 /* Documents, support, privacy and guides share the same rhythm. */
 .document > article { min-inline-size: 0; max-inline-size: 76ch; margin-inline: auto; overflow-wrap: anywhere; }
 .document > article > * + * { margin-block-start: var(--space-6); }
-.document-heading { padding-block-end: var(--space-6); border-block-end: 1px solid var(--line); display: grid; gap: var(--space-3); }
+.document-heading { padding-block-end: var(--space-6); border-block-end: 1px solid var(--line); display: grid; grid-template-columns: minmax(0, 1fr); min-inline-size: 0; gap: var(--space-3); }
 .document h1 { font-size: clamp(2rem, 4vw, 3.25rem); }
 .document h2 { font-size: clamp(1.15rem, 2vw, 1.5rem); line-height: 1.4; }
 .document article p { line-height: 1.72; }
