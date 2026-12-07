@@ -2,11 +2,18 @@
 
 **Your university. Your language. Your personal AI tutor.**
 
-Uni Lecture Tutor (public product version **1.2.0**) is an independent, multilingual university learning assistant designed for ChatGPT. Turn readable lectures into structured study sessions, build understanding, practise independently and prepare for exams.
+Uni Lecture Tutor (public product version **1.3.0**) is an independent, multilingual university learning assistant designed for ChatGPT. Turn readable lectures into structured study sessions, build understanding, practise independently and prepare for exams.
 
-## Public release 1.2.0
+## Public release 1.3.0
 
-Version 1.2.0 was approved by OpenAI on 3 December 2026. [Open Uni Lecture Tutor in ChatGPT](https://chatgpt.com/plugins/plugin_asdk_app_6b0985a24dd08191a51a3572ee9d3614). Access depends on the plan, region, workspace and supported interface.
+Version 1.3.0 was approved by OpenAI on 7 December 2026. [Open Uni Lecture Tutor in ChatGPT](https://chatgpt.com/plugins/plugin_asdk_app_6b0985a24dd08191a51a3572ee9d3614). Access depends on the plan, region, workspace and supported interface.
+
+- **Stronger learning continuity:** Resume from the last supported learning step with clearer coverage, pending exercises and evidence of independent performance. Skipping an exercise without assessment keeps it open for later review rather than marking it wrong.
+- **Discipline-aware semantic checks:** The tutor is designed to check reasoning, terminology, assumptions and context across academic disciplines. It distinguishes bounded executable checks from manual review and flags uncertainty rather than claiming universal verification.
+- **Scientific reasoning across languages:** Work through derivations, units, conditions and subject-specific meaning while keeping explanation and exam languages separate. Translations and paraphrases are checked for meaning where evidence permits; equivalence is not guaranteed.
+- **More robust recovery and validation:** Structured checkpoints, recovery rules and validation help identify inconsistent progress and separate independent mastery from imported or assisted results. Host capabilities and accessible source files still determine what can be verified.
+
+Earlier capabilities remain included:
 
 - **Notation literacy:** Explain the name, reading, meaning and operation of letters, Greek symbols, accents, indices, operators and formula conditions, with context-specific alternative meanings.
 - **Adaptive pedagogy:** Choose teaching strategies, diagnostic questions, worked examples and gradually reduced hints based on available learning evidence. A final answer alone does not establish a learner's reasoning.
