@@ -2,16 +2,22 @@
 
 **Your university. Your language. Your personal AI tutor.**
 
-Uni Lecture Tutor (public product version **1.3.0**) is an independent, multilingual university learning assistant designed for ChatGPT. Turn readable lectures into structured study sessions, build understanding, practise independently and prepare for exams.
+Uni Lecture Tutor (public product version **2.0.0**) is an independent, multilingual university learning assistant designed for ChatGPT. Turn readable lectures into structured study sessions, build understanding, practise independently and prepare for exams.
 
-## Public release 1.3.0
+## Public release 2.0.0
 
-Version 1.3.0 was approved by OpenAI on 7 December 2026. [Open Uni Lecture Tutor in ChatGPT](https://chatgpt.com/plugins/plugin_asdk_app_6b0985a24dd08191a51a3572ee9d3614). Access depends on the plan, region, workspace and supported interface.
+Version 2.0.0 is now available in the public ChatGPT directory. [Open Uni Lecture Tutor in ChatGPT](https://chatgpt.com/plugins/plugin_asdk_app_6b0985a24dd08191a51a3572ee9d3614). Access depends on the plan, region, workspace and supported interface.
 
 - **Stronger learning continuity:** Resume from the last supported learning step with clearer coverage, pending exercises and evidence of independent performance. Skipping an exercise without assessment keeps it open for later review rather than marking it wrong.
 - **Discipline-aware semantic checks:** The tutor is designed to check reasoning, terminology, assumptions and context across academic disciplines. It distinguishes bounded executable checks from manual review and flags uncertainty rather than claiming universal verification.
 - **Scientific reasoning across languages:** Work through derivations, units, conditions and subject-specific meaning while keeping explanation and exam languages separate. Translations and paraphrases are checked for meaning where evidence permits; equivalence is not guaranteed.
 - **More robust recovery and validation:** Structured checkpoints, recovery rules and validation help identify inconsistent progress and separate independent mastery from imported or assisted results. Host capabilities and accessible source files still determine what can be verified.
+
+- **Learning Intelligence:** Advisory skill profiles, knowledge graphs, study dashboards, prerequisite diagnostics, transfer, teach-back, counterexamples and recovery probes. Plans and imported history are not verified learning evidence.
+- **Model-led semantic review:** Source reconstruction, bidirectional meaning comparison, bounded formal verification and explicit conflict resolution; AI remains fallible and uncertain claims stay qualified.
+- **Canonical evidence and assessment protection:** Shared eligibility, review continuity and scope guards protect independent assessments, including paused ones. Guided error feedback adapts to the first consequential error and supports a distinct retry without forcing repetition.
+- **Optional native learning features:** Supplementary flashcards, quizzes and voice practice when supported, with direction-safe RTL/LTR presentation and typed alternatives. No replacement of protected assessments.
+- **Consolidated architecture:** Shared validation contracts, simplified dependencies and reduced repeated context processing. Existing checkpoint and exam compatibility and the numeric-only MCP service are preserved.
 
 Earlier capabilities remain included:
 

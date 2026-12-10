@@ -1,6 +1,6 @@
 {
-  "publicVersion": "1.3.0",
-  "releaseAnchor": "release-130",
+  "publicVersion": "2.0.0",
+  "releaseAnchor": "release-200",
   "baseGuidePrompts": 3,
-  "releaseGuidePrompts": 4
+  "releaseGuidePrompts": 7
 }
