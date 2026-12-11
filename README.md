@@ -2,11 +2,23 @@
 
 **Your university. Your language. Your personal AI tutor.**
 
-Uni Lecture Tutor (public product version **2.0.0**) is an independent, multilingual university learning assistant designed for ChatGPT. Turn readable lectures into structured study sessions, build understanding, practise independently and prepare for exams.
+Uni Lecture Tutor (public product version **2.1.0**) is an independent, multilingual university learning assistant designed for ChatGPT. Turn readable lectures into adaptive study sessions, identify and repair knowledge gaps, retest independently and return to the original learning path.
 
-## Public release 2.0.0
+## Public release 2.1.0
 
-Version 2.0.0 is now available in the public ChatGPT directory. [Open Uni Lecture Tutor in ChatGPT](https://chatgpt.com/plugins/plugin_asdk_app_6b0985a24dd08191a51a3572ee9d3614). Access depends on the plan, region, workspace and supported interface.
+Version 2.1.0 is now available in the public ChatGPT directory. [Open Uni Lecture Tutor in ChatGPT](https://chatgpt.com/plugins/plugin_asdk_app_6b0985a24dd08191a51a3572ee9d3614). Access depends on the plan, region, workspace and supported interface.
+
+- **Adaptive learning decisions:** Select a suitable next objective from the current concept, skill evidence, prerequisites, review needs and your preferences. Recommendations are advisory; you remain in control of pace and learning mode.
+- **Diagnose, repair and resume:** In guided practice, the tutor identifies the first consequential error, checks a plausible cause with a diagnostic question, explains the confirmed gap and offers a distinct independent retry. It preserves the original study anchor and unresolved review needs.
+- **Focus on the actual knowledge gap:** Distinguish a missing prerequisite from an unspecified relationship or an execution slip. Existing qualified skill evidence helps avoid unnecessary repetition; ambiguous causes require clarification rather than a confident diagnosis.
+- **Evidence-aware skill profile:** Distinguish recall, explanation, procedure, strategy, near and far transfer, and academic language. Separate historical achievement from current review needs; no arbitrary competence score, official grade or psychological diagnosis.
+- **Adaptive retention and review:** Qualified dated retrieval can guide proposed review intervals. Later errors trigger review, while skipping is neither failure nor independent success. Future review obligations remain separate from planned study.
+- **Exam intelligence:** Link genuinely inspected past-paper questions to course concepts with precise locators, distinguish duplicate sittings and unknown mappings, and practise distinct questions. Historical patterns are not exam predictions.
+- **Transfer and independent practice:** Move from familiar examples to new applications, examine assumptions and distinguish surface variations from genuine transfer. Helped or imported answers do not automatically count as independent evidence.
+- **Multi-course study planning:** Plan across modules using exam dates, varying daily time budgets, prerequisites and review obligations. See what cannot fit; scheduling is not completion or mastery.
+- **Refined semantic review:** Model-led comparison of meaning, conditions, quantities and scientific relations is supported by bounded checks. Known local regression cases were improved; open-ended semantic equivalence is not guaranteed.
+
+The capabilities introduced in 2.0.0 remain included:
 
 - **Stronger learning continuity:** Resume from the last supported learning step with clearer coverage, pending exercises and evidence of independent performance. Skipping an exercise without assessment keeps it open for later review rather than marking it wrong.
 - **Discipline-aware semantic checks:** The tutor is designed to check reasoning, terminology, assumptions and context across academic disciplines. It distinguishes bounded executable checks from manual review and flags uncertainty rather than claiming universal verification.
