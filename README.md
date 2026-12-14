@@ -2,11 +2,20 @@
 
 **Your university. Your language. Your personal AI tutor.**
 
-Uni Lecture Tutor (public product version **2.1.0**) is an independent, multilingual university learning assistant designed for ChatGPT. Turn readable lectures into adaptive study sessions, identify and repair knowledge gaps, retest independently and return to the original learning path.
+Uni Lecture Tutor (public product version **2.2.0**) is an independent, multilingual university learning assistant designed for ChatGPT. Turn readable lectures into adaptive study sessions, identify and repair knowledge gaps, retest independently and return to the original learning path.
 
-## Public release 2.1.0
+## Public release 2.2.0
 
-Version 2.1.0 is now available in the public ChatGPT directory. [Open Uni Lecture Tutor in ChatGPT](https://chatgpt.com/plugins/plugin_asdk_app_6b0985a24dd08191a51a3572ee9d3614). Access depends on the plan, region, workspace and supported interface.
+Version 2.2.0 is now available in the public ChatGPT directory. [Open Uni Lecture Tutor in ChatGPT](https://chatgpt.com/plugins/plugin_asdk_app_6b0985a24dd08191a51a3572ee9d3614). Access depends on the plan, region, workspace and supported interface.
+
+Version 2.2.0 focuses on presentation reliability, clearer learning navigation and recovery. It builds on the adaptive learning and gap-repair workflow introduced in 2.1.0; those capabilities remain available.
+
+- **Direction-aware academic content:** Arabic and other right-to-left explanations remain separate from left-to-right academic notes, formulas and terminology. Direction-safe text is available when rich presentation is unavailable.
+- **More resilient academic cards:** The tutor is designed to select supported presentation routes and recover from missing, blank or unusable cards. A readable text alternative lets you continue without relying on a particular device or interface.
+- **Clearer continuation and recovery:** More focused instructions distinguish teaching, practice and continuation. If a control is unavailable, state your next action in text; a display failure should not be treated as an answer or completed assessment.
+- **Version-aware startup:** When troubleshooting, distinguish the version listed in the directory from the version actually available in a conversation. If the tutor cannot verify its version or load its instructions, it should say so rather than guess.
+
+### Retained capabilities from 2.1.0
 
 - **Adaptive learning decisions:** Select a suitable next objective from the current concept, skill evidence, prerequisites, review needs and your preferences. Recommendations are advisory; you remain in control of pace and learning mode.
 - **Diagnose, repair and resume:** In guided practice, the tutor identifies the first consequential error, checks a plausible cause with a diagnostic question, explains the confirmed gap and offers a distinct independent retry. It preserves the original study anchor and unresolved review needs.
