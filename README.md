@@ -2,9 +2,19 @@
 
 **Your university. Your language. Your personal AI tutor.**
 
-Uni Lecture Tutor (public product version **2.3.0**) is an independent, multilingual university learning assistant designed for ChatGPT. Turn readable lectures into adaptive study sessions, identify and repair knowledge gaps, retest independently and return to the original learning path.
+Uni Lecture Tutor (product version **2.4.0**) is an independent, multilingual university learning assistant designed for ChatGPT. Turn readable lectures into adaptive study sessions, identify and repair knowledge gaps, retest independently and return to the original learning path.
 
-## Public release 2.3.0
+## PDF Course Pack (2.4.0)
+
+Turn your lectures, exercise sheets and past exam papers into a structured, printable study companion. More than a summary: detailed explanations, worked examples, practice space and exam-oriented guidance in one coherent PDF.
+
+PDF creation depends on available ChatGPT file tools and accessible source materials. Large courses may require multiple volumes. Report unreadable or uninspected content; never invent coverage or reveal protected questions. Review generated content against your sources. If PDF creation is unavailable, request copyable text instead.
+
+Example prompt: Create a comprehensive PDF Course Pack from all my uploaded lectures, exercise sheets and past exams. Explain all verified topics in detail, connect relevant exercises and exam questions to sources, include worked examples and leave enough blank space to solve exercises. Add a professional cover with the original course title, table of contents, page numbers and a separate solutions section where permitted. Report any unreadable or uncovered sources.
+
+[Explore the PDF Course Pack feature and copy prompts](https://0-mkdad.github.io/uni-lecture-tutor-website/#course-pack).
+
+## Public release 2.3.0 (retained learning capabilities)
 
 Version 2.3.0 is now available in the public ChatGPT directory. [Open Uni Lecture Tutor in ChatGPT](https://chatgpt.com/plugins/plugin_asdk_app_6b0985a24dd08191a51a3572ee9d3614). Access depends on the plan, region, workspace and supported interface.
 
