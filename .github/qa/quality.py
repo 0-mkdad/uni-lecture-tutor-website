@@ -159,7 +159,10 @@ def run():
             check(page.class_count("demo-extras") == 1, f"{path}: missing demo overview")
             for anchor in ("study-modes", "languages-learning", "source-integrity", "learning-progress", "exports"):
                 check(anchor in page.ids, f"{path}: missing capability section {anchor}")
-            check(page.class_count("export-card") == 8, f"{path}: expected eight export types")
+            check(page.class_count("export-card") == RELEASE["exportTypes"], f"{path}: incorrect export count")
+            check(page.class_count("course-pack-prompt") == RELEASE["releaseGuidePrompts"], f"{path}: incorrect Course Pack prompt count")
+            check("style.css?v=2.4.0-2" in source, f"{path}: missing versioned stylesheet")
+            check(page.class_count("course-pack-footer") == 1, f"{path}: missing Course Pack footer")
             check(page.class_count("provenance-card") == 5, f"{path}: expected five provenance labels")
             check(page.class_count("discipline-text") == 24, f"{path}: expected 24 discipline explanations")
             check(page.class_count("language-example") == 1, f"{path}: missing multilingual example")

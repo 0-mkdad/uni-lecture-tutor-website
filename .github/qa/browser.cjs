@@ -58,6 +58,33 @@ const prefix = lang => lang === "en" ? "" : lang + "/";
               assert.ok(await page.locator("#workflow .flow-status").isVisible());
               assert.ok((await page.locator(".upgrade-hero-copy .kicker").textContent()).includes(release.publicVersion), "current public release heading");
               assert.ok(await page.locator("#" + release.releaseAnchor).isVisible(), "current release section");
+              assert.equal(await page.locator("#course-pack .course-pack-prompt").count(), release.releaseGuidePrompts);
+              assert.ok((await page.locator("#release-230-title").textContent()).includes(release.publicVersion), "current learning capabilities version");
+              const packLayout = await page.locator("#course-pack").evaluate(el => {
+                const top = el.querySelector(".course-pack-top");
+                const cover = el.querySelector(".course-pack-cover");
+                const paper = el.querySelector(".course-pack-paper");
+                const prompts = el.querySelector(".course-pack-prompts");
+                const cards = [...prompts.children].map(c => c.getBoundingClientRect());
+                const footer = el.querySelector(".course-pack-footer");
+                const actions = footer.querySelector(".course-pack-actions");
+                const note = footer.querySelector(".course-pack-disclosure");
+                return {
+                  topDisplay: getComputedStyle(top).display,
+                  coverDisplay: getComputedStyle(cover).display,
+                  paperColor: getComputedStyle(paper).backgroundColor,
+                  stacked: Math.abs(cards[0].top - cards[1].top) > 1,
+                  contained: cards.every(c => c.left >= prompts.getBoundingClientRect().left - 1 && c.right <= prompts.getBoundingClientRect().right + 1),
+                  footerGap: actions.getBoundingClientRect().top - note.getBoundingClientRect().bottom
+                };
+              });
+              assert.equal(packLayout.topDisplay, "grid", "Course Pack layout CSS loaded");
+              assert.equal(packLayout.coverDisplay, "grid", "PDF cover styling loaded");
+              assert.equal(packLayout.paperColor, "rgb(255, 254, 250)", "PDF preview paper color");
+              assert.equal(packLayout.stacked, profile.viewport.width <= 768, "Course Pack prompt responsive grid");
+              assert.ok(packLayout.contained, "Course Pack cards overflow");
+              assert.ok(packLayout.footerGap >= 12, "Course Pack footer spacing");
+              await page.locator("#course-pack").screenshot({path: path.join(ARTIFACTS, profile.name + "-" + lang + "-course-pack.png")});
               const flowLayout = await page.locator(".learning-flow").evaluate(el => {
                 const r = el.getBoundingClientRect();
                 const cards = [...el.children].map(c => c.getBoundingClientRect());
@@ -68,7 +95,7 @@ const prefix = lang => lang === "en" ? "" : lang + "/";
               assert.ok(flowLayout.equalWidth, "learning flow cards must have equal width");
               if (!flowLayout.stacked) assert.ok(flowLayout.equalHeight, "side-by-side learning flow cards must have equal height");
               assert.equal(await page.locator(".demo-extras li").count(), 4);
-              assert.equal(await page.locator(".export-card").count(), 8);
+              assert.equal(await page.locator(".export-card").count(), release.exportTypes);
               assert.equal(await page.locator(".provenance-card").count(), 5);
               assert.equal(await page.locator(".discipline-text").count(), 24);
               assert.equal(await page.locator(".language-choices > div").count(), 3);

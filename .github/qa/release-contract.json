@@ -1,6 +1,7 @@
 {
-  "publicVersion": "2.3.0",
-  "releaseAnchor": "release-230",
-  "baseGuidePrompts": 3,
-  "releaseGuidePrompts": 11
+  "publicVersion": "2.4.0",
+  "releaseAnchor": "course-pack",
+  "baseGuidePrompts": 14,
+  "releaseGuidePrompts": 4,
+  "exportTypes": 9
 }
